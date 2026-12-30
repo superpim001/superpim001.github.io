@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Returning to the local sign-in helper</title>
+</head>
+<body>
+<p>Returning to the local sign-in helper&hellip;</p>
+<script>
+  // Forward only to the fixed local helper, keeping the query string.
+  location.replace("http://localhost:43821/callback" + location.search);
+</script>
+</body>
+</html>
